@@ -1,0 +1,48 @@
+# =========================
+# Maven & Build
+# =========================
+/target/
+/build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+!/mvnw
+!/mvnw.cmd
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+~/.m2/
+
+# =========================
+# IDEs
+# =========================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# =========================
+# Outros
+# =========================
+*.log
+*.tmp
+*.bak
